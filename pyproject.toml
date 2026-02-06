@@ -1,9 +1,9 @@
 [project]
-name = "spotify-mcp"
+name = "iflow-mcp_jamiew-spotify-mcp"
 version = "0.2.0"
 description = "MCP spotify project"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
  "mcp[cli]>=1.12.0",
  "python-dotenv>=1.0.1",
@@ -14,12 +14,11 @@ name = "Varun Srivastava"
 email = "varun.neal@berkeley.edu"
 
 [build-system]
-requires = [ "hatchling",]
-build-backend = "hatchling.build"
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
 
 [dependency-groups]
 dev = [
-    "spotify-mcp",
     "pytest>=8.0.0",
     "pytest-asyncio>=0.23.0",
     "pytest-mock>=3.12.0",
@@ -30,9 +29,6 @@ dev = [
     "ruff>=0.6.0",
     "bandit>=1.7.0",
 ]
-
-[tool.uv.sources]
-spotify-mcp = { workspace = true }
 
 [project.scripts]
 spotify-mcp = "spotify_mcp:main"

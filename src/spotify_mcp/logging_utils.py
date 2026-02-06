@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 F = TypeVar("F", bound=Callable[..., Any])
 
 
-def log_tool_execution[F: Callable[..., Any]](func: F) -> F:
+def log_tool_execution(func: F) -> F:
     """Decorator to log tool execution with timing and parameters."""
 
     @functools.wraps(func)

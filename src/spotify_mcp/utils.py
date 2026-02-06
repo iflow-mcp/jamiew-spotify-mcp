@@ -218,7 +218,7 @@ def build_search_query(
     return quote(" ".join(query_parts))
 
 
-def validate[T](func: Callable[..., T]) -> Callable[..., T]:
+def validate(func: Callable[..., T]) -> Callable[..., T]:
     """
     Decorator for Spotify API methods that handles authentication and device validation.
     - Checks and refreshes authentication if needed
